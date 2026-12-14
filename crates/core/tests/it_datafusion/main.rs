@@ -13,6 +13,7 @@ mod datafusion_dat;
 mod datafusion_table_provider;
 mod dst_commits;
 mod file_selection_bench_bridge;
+mod float_partition_signed_zero;
 mod integration;
 mod integration_checkpoint;
 mod integration_datafusion;
